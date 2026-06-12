@@ -131,3 +131,8 @@ Your recovered video `final_perfect_video.mp4` will play flawlessly at a stable 
 
 ## License
 MIT License. Feel free to share and modify to help others rescue their corrupted recordings!
+
+---
+
+## Search Tags / Hashtags
+#videorecovery #untrunc #snippingtool #ffmpeg #h264 #sps #pps #mp4repair #windows-snipping-tool #screen-recording-repair #vfr-stutter-fix
